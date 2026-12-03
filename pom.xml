@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.fmuia.axon</groupId>
+    <groupId>com.fmuiapps.axon</groupId>
     <artifactId>axon-common</artifactId>
     <version>1.0-SNAPSHOT</version>
 
@@ -20,13 +20,13 @@
         <repository>
             <id>github</id>
             <name>GitHub Packages</name>
-            <url>https://github.com/francescomuia/axon-common.git</url>
+            <url>https://github.com/francescomuia/axon-common</url>
         </repository>
         <!-- Opzionale: se usi versioni -SNAPSHOT -->
         <snapshotRepository>
             <id>github</id>
             <name>GitHub Packages</name>
-            <url>https://github.com/francescomuia/axon-common.git</url>
+            <url>https://github.com/francescomuia/axon-common</url>
         </snapshotRepository>
     </distributionManagement>
 
