@@ -20,13 +20,13 @@
         <repository>
             <id>github</id>
             <name>GitHub Packages</name>
-            <url>https://github.com/francescomuia/axon-common</url>
+            <url>https://maven.pkg.github.com/francescomuia/axon-common</url>
         </repository>
         <!-- Opzionale: se usi versioni -SNAPSHOT -->
         <snapshotRepository>
             <id>github</id>
             <name>GitHub Packages</name>
-            <url>https://github.com/francescomuia/axon-common</url>
+            <url>https://maven.pkg.github.com/francescomuia/axon-common</url>
         </snapshotRepository>
     </distributionManagement>
 
